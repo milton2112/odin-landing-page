@@ -15,91 +15,89 @@
 <body>
   <!-- HEADER -->
   <header class="site-header">
-    <div class="container header-inner">
-      <div class="logo">Header Logo</div>
-      <nav class="nav">
-        <a href="#">header link one</a>
-        <a href="#">header link two</a>
-        <a href="#">header link three</a>
-      </nav>
+  <div class="container header-inner">
+    <div class="logo">
+      <img src="images/logo.png" alt="TravelNow Logo" height="40">
     </div>
-  </header>
+    <nav class="nav">
+      <a href="#destinations">Destinations</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
 
   <!-- HERO -->
-  <section class="hero">
-    <div class="container hero-inner">
-      <div class="hero-copy">
-        <h1>This website is awesome</h1>
-        <p>
-          This website has some subtext that goes here under the main title.
-          It's a smaller font and the color is lower contrast.
-        </p>
-        <button class="btn btn-primary">Sign up</button>
-      </div>
-
-      <!-- Placeholder de imagen -->
-      <div class="hero-image" aria-label="image placeholder">
-        this is a placeholder for an image
-      </div>
+ <section class="hero" id="about">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <h1>Discover the World's Most Beautiful Places</h1>
+      <p>From tropical beaches to mountain adventures, explore destinations that inspire and amaze.</p>
+      <a href="#destinations" class="btn btn-primary">Explore Now</a>
     </div>
-  </section>
+
+    <div class="hero-image">
+      <img src="images/hero.jpg" alt="Beautiful tropical beach">
+    </div>
+  </div>
+</section>
+
 
   <!-- INFO / CARDS -->
-  <section class="info">
-    <div class="container">
-      <h2>Some random information.</h2>
-      <div class="cards">
-        <div class="card">
-          <div class="box"></div>
-          <p>this is some subtext under an illustration or image</p>
-        </div>
-        <div class="card">
-          <div class="box"></div>
-          <p>this is some subtext under an illustration or image</p>
-        </div>
-        <div class="card">
-          <div class="box"></div>
-          <p>this is some subtext under an illustration or image</p>
-        </div>
-        <div class="card">
-          <div class="box"></div>
-          <p>this is some subtext under an illustration or image</p>
-        </div>
+  <section class="info" id="destinations">
+  <div class="container">
+    <h2>Top Destinations</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="images/card1.jpg" alt="Mountain view" class="box">
+        <p>Experience the magic of the Alps with breathtaking snowy landscapes.</p>
+      </div>
+      <div class="card">
+        <img src="images/card2.jpg" alt="Modern city skyline" class="box">
+        <p>Feel the pulse of the city that never sleeps – explore its lights and culture.</p>
+      </div>
+      <div class="card">
+        <img src="images/card3.jpg" alt="Forest waterfall" class="box">
+        <p>Reconnect with nature surrounded by green forests and waterfalls.</p>
+      </div>
+      <div class="card">
+        <img src="images/card4.jpg" alt="Desert dunes" class="box">
+        <p>Adventure into the vast beauty of golden deserts under starry skies.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
 
   <!-- QUOTE -->
   <section class="quote">
-    <div class="container">
-      <blockquote>
-        <p>
-          This is an inspiring quote, or a testimonial from a customer. Maybe it’s just filling up space,
-          or maybe people will actually read it. Who knows? All I know is that it looks nice.
-        </p>
-        <cite>- Thor, God of Thunder</cite>
-      </blockquote>
-    </div>
-  </section>
+  <div class="container">
+    <blockquote>
+      <p>"Traveling – it leaves you speechless, then turns you into a storyteller."</p>
+      <cite>- Ibn Battuta</cite>
+    </blockquote>
+  </div>
+</section>
+
 
   <!-- CALL TO ACTION -->
-  <section class="cta">
-    <div class="container">
-      <div class="cta-box">
-        <div class="cta-copy">
-          <h3>Call to action! It’s time!</h3>
-          <p>Sign up for our product by clicking that button right over there!</p>
-        </div>
-        <button class="btn btn-outline">Sign up</button>
+  <section class="cta" id="contact">
+  <div class="container">
+    <div class="cta-box">
+      <div class="cta-copy">
+        <h3>Ready for your next adventure?</h3>
+        <p>Sign up to get exclusive travel guides and deals!</p>
       </div>
+      <a href="mailto:info@travelnow.com" class="btn btn-outline">Sign Up</a>
     </div>
-  </section>
+  </div>
+</section>
+
 
   <!-- FOOTER -->
   <footer class="site-footer">
-    <div class="container">
-      <small>Copyright © The Odin Project 2021</small>
-    </div>
-  </footer>
-</body>
-</html>
+  <div class="container">
+    <small>© 2025 TravelNow. All rights reserved.</small>
+  </div>
+</footer>
+
